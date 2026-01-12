@@ -53,7 +53,7 @@ public class Manager : MonoBehaviour
         {
             if (!manager)
             {
-                manager = FindObjectOfType(typeof(Manager)) as Manager;
+                manager = FindFirstObjectByType(typeof(Manager)) as Manager;
                 if (!manager)
                 {
                     Debug.LogError("There needs to be one active Manager script on a GameObject in your scene.");
