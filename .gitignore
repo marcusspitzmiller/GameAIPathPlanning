@@ -51,6 +51,10 @@ ExportedObj/
 *.opendb
 *.VC.db
 
+# C# / VS Code language-service cache
+
+*.csproj.lscache
+
 # Unity3D generated meta files
 *.pidb.meta
 *.pdb.meta
